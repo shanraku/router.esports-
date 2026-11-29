@@ -98,3 +98,5 @@
 @media(prefers-reduced-motion:reduce){
   .circuit-feature,.circuit-sidecard{transition:none!important}
 }
+
+/* Responsive showcase styles are intentionally lightweight for mobile devices. */
