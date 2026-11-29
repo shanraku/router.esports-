@@ -44,14 +44,14 @@ function Home(){return <main className="premium-home">
 
   <section className="competition-showcase">
     <div className="circuit-heading">
-      <div><div className="section-overline"><span>THE COMPETITIVE CIRCUIT</span><i>01 / LIVE PLATFORM</i></div><h2>BUILT FOR THE<br/><em>BIG MOMENT.</em></h2></div>
+      <div><div className="section-overline"><span>THE COMPETITIVE CIRCUIT</span><i>01 / PLATFORM OVERVIEW</i></div><h2>BUILT FOR THE<br/><em>BIG MOMENT.</em></h2></div>
       <p>From your first tournament to your next creator drop, every step should be clear, fair and earned.</p>
     </div>
     <div className="circuit-board">
       <Link to="/tournaments" className="circuit-feature">
-        <div className="circuit-feature-top"><span>01 / TOURNAMENT HUB</span><span className="circuit-status"><i/> LIVE DATA ONLY</span></div>
+        <div className="circuit-feature-top"><span>01 / TOURNAMENT HUB</span><span className="circuit-status"><i/> OFFICIAL LISTINGS</span></div>
         <div className="circuit-feature-art"><div className="circuit-ring circuit-ring-one"/><div className="circuit-ring circuit-ring-two"/><strong>R<span>.</span></strong><small>ENTER THE ARENA</small></div>
-        <div className="circuit-feature-copy"><div><h3>REAL EVENTS.<br/>REAL RULES.</h3><p>Browse official community tournaments. Listings appear only after an organiser publishes a verified event.</p></div><b>VIEW TOURNAMENTS ↗</b></div>
+        <div className="circuit-feature-copy"><div><h3>REAL EVENTS.<br/>REAL RULES.</h3><p>Browse official community tournaments. Event details will appear here as organisers publish them.</p></div><b>VIEW TOURNAMENTS ↗</b></div>
       </Link>
       <div className="circuit-sidecards">
         <Link to="/leaderboard" className="circuit-sidecard">
@@ -62,7 +62,7 @@ function Home(){return <main className="premium-home">
         </Link>
       </div>
     </div>
-    <div className="circuit-footnote"><span>NO INVENTED COUNTS. NO FAKE PRIZE POOLS.</span><span>ONLY VERIFIED EVENTS & REVIEWED RESULTS.</span></div>
+    <div className="circuit-footnote"><span>NO INVENTED COUNTS. NO FAKE PRIZE POOLS.</span><span>CLEAR EVENT DETAILS. RESULTS SUBJECT TO REVIEW.</span></div>
   </section>
 
   <section className="platform-intro">
