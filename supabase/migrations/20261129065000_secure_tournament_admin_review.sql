@@ -3,7 +3,6 @@
 
 create schema if not exists private;
 revoke all on schema private from public, anon, authenticated;
-grant usage on schema private to service_role;
 
 create table if not exists private.admin_memberships (
   user_id uuid primary key references auth.users(id) on delete cascade,
@@ -38,7 +37,6 @@ create index if not exists admin_audit_logs_actor_idx
 alter table private.admin_memberships enable row level security;
 alter table private.admin_audit_logs enable row level security;
 revoke all on table private.admin_memberships, private.admin_audit_logs from public, anon, authenticated;
-grant all on table private.admin_memberships, private.admin_audit_logs to service_role;
 
 -- Drafts remain visible only to their creator. Admin review reads go through the
 -- server-side edge function, which checks active membership and AAL2.
