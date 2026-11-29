@@ -1,0 +1,16 @@
+.mfa-page{width:min(980px,calc(100% - 40px));margin:0 auto;padding:54px 0 90px}
+.mfa-heading{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:28px 0 34px}
+.mfa-heading h1{margin:0;font:800 clamp(42px,7vw,72px)/.94 var(--font-display);letter-spacing:-.075em;color:#f5f6ff}
+.mfa-heading h1 span{background:linear-gradient(100deg,#a99aff,#66dcff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.mfa-heading p{margin:16px 0 0;color:#9ba2b5;font-size:13px;line-height:1.7}
+.mfa-mark{font:900 76px/.9 var(--font-display);color:#a99aff;text-shadow:0 0 36px rgba(130,113,255,.28)}.mfa-mark span{color:#69dfff}
+.mfa-panel{padding:28px;border:1px solid rgba(145,151,210,.22);background:linear-gradient(145deg,rgba(25,30,59,.86),rgba(10,14,28,.96));color:#aeb6ca;font-size:12px;line-height:1.8}
+.mfa-panel>b{display:block;color:#f4f5ff;font:700 18px var(--font-display);margin-bottom:8px}
+.mfa-panel h2{color:#f4f5ff;font:700 24px var(--font-display);margin:10px 0}
+.mfa-status{color:#75dfff;font:9px var(--font-mono);letter-spacing:1.4px}
+.mfa-qr{width:220px;max-width:100%;padding:12px;margin:22px auto;background:#fff;border-radius:12px}.mfa-qr img{display:block;width:100%;height:auto}
+.mfa-secret{margin:16px 0;padding:14px;border:1px solid rgba(145,151,210,.2);overflow-wrap:anywhere}.mfa-secret small{display:block;color:#75dfff;font:9px var(--font-mono);margin-bottom:8px}.mfa-secret code{color:#f5f6ff;font-size:12px;letter-spacing:1px}
+.mfa-code-label{display:block;max-width:340px;margin:20px 0 12px;color:#75dfff;font:9px var(--font-mono);letter-spacing:1px}.mfa-code-label input{display:block;width:100%;box-sizing:border-box;margin-top:9px;padding:14px;background:#0d1225;border:1px solid rgba(145,151,210,.3);color:#fff;font:700 22px var(--font-display);letter-spacing:8px;outline:none}
+.mfa-safety{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:16px 18px;margin:22px 0 28px;border:1px solid rgba(255,190,120,.22);background:rgba(120,75,35,.08)}.mfa-safety>b{color:#ffc58b;font:9px var(--font-mono);letter-spacing:1.4px}.mfa-safety p{margin:0;color:#aeb6ca;font-size:11px;line-height:1.8}
+.mfa-feedback{margin:16px 0 0;color:#8fe3c1;font-size:12px}.mfa-feedback.error{color:#ffb39d}
+@media(max-width:620px){.mfa-page{padding-top:34px}.mfa-heading{align-items:flex-start}.mfa-mark{font-size:54px}.mfa-panel{padding:20px}.mfa-safety{grid-template-columns:1fr;gap:8px}}
