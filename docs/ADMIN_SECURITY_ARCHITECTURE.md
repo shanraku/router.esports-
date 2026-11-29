@@ -1,12 +1,12 @@
 # ROUTER.ESPORTS — Admin Security Architecture
 
-Status: design proposal only. No database objects, admin accounts, policies, or privileged functions have been created or enabled.
+Status: partially implemented. The tournament-admin migration adds private membership and audit tables plus service-role-only review RPCs. The `admin-tournament-review` Edge Function and gated review page are included in this change. No admin membership is seeded automatically; no privileged action is usable until an owner grants a membership and the operator signs in at AAL2.
 
 ## 1. Security boundary
 
-The current `/admin` route is a public, non-functional UI preview. Hiding a link or checking a browser-side role is not access control. Before launch, every administrative read and write must be authorized by the backend. A user must never gain admin access by editing local storage, React state, URL parameters, request bodies, or editable user metadata.
+The `/admin` route remains a non-functional overview preview. `/admin/tournaments` is a review UI only; all queue reads and publish actions go through a server-side Edge Function. Hiding a link or checking a browser-side role is not access control. The Edge Function validates the Supabase session, AAL2 assurance and current membership before invoking service-role-only database functions. A user must never gain admin access by editing local storage, React state, URL parameters, request bodies, or editable user metadata.
 
-ROUTER.ESPORTS must use its own Supabase project. Do not reuse Mauqify or Global Open Source Hub projects. Project creation is intentionally pending until the owner selects the Supabase organization and reviews any quoted cost.
+ROUTER.ESPORTS uses its own Supabase project (`lrtjkxufvzrkecospgvq`). Do not reuse Mauqify or Global Open Source Hub projects.
 
 ## 2. Identity and authorization
 
@@ -17,7 +17,9 @@ ROUTER.ESPORTS must use its own Supabase project. Do not reuse Mauqify or Global
 - Require MFA and an assurance level of AAL2 for every privileged action. Re-check assurance on the server for sensitive operations; do not rely only on a UI badge.
 - Revocation must take effect promptly. For sensitive operations, verify the current membership/status server-side rather than relying only on potentially stale JWT claims.
 
-## 3. Database layout (proposed)
+## 3. Database layout
+
+The tournament-admin migration creates the private membership and audit tables below. They have RLS enabled, no browser grants, and are not intended for direct Data API access. Database-owner access is required to grant or revoke memberships.
 
 Keep internal authorization and audit data in a non-exposed `private` schema.
 
@@ -46,6 +48,11 @@ Keep internal authorization and audit data in a non-exposed `private` schema.
 Tournament moderation, user reports, match-result reviews, support cases, and announcements should live in their own domain tables. Each action should capture status, reviewer, timestamps, reason, and relevant evidence references. Avoid one broad admin table that grants unrelated access.
 
 ## 4. Access-control rules
+
+- The tournament review Edge Function uses `auth.getUser` and `auth.getClaims` to validate the bearer token and require `aal = aal2`.
+- The Edge Function passes only the verified Auth user ID to database functions. The database functions check the current active membership in `private.admin_memberships` on every call.
+- The public RPC wrappers are executable only by `service_role`; the browser never receives or stores the service-role key. The private schema and its tables have no grants to browser/API roles.
+- The public tournament SELECT policy now exposes published public events and a creator's own drafts. Admin draft reads are served only by the gated Edge Function.
 
 - Enable RLS on every table in an exposed schema.
 - Keep the `private` schema out of the Data API exposure list; grant no direct browser access to internal membership or audit tables.
@@ -88,4 +95,4 @@ Do not activate admin functionality until all gates pass:
 6. Negative tests prove ordinary users cannot read admin records or invoke admin actions.
 7. A security review and backup/restore check are complete.
 
-Until then, `/admin` remains a preview with disabled controls and no real data.
+No admin membership is automatically created. Before use, the project owner must grant a specific Auth user an active `super_admin` or `tournament_moderator` membership through the Supabase SQL Editor, after confirming the account identity. That user must enroll in MFA and reach AAL2. The `/admin` overview remains a preview; `/admin/tournaments` returns no privileged data until both gates pass.
