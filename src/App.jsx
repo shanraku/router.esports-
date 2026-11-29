@@ -42,6 +42,29 @@ function Home(){return <main className="premium-home">
     <Link to="/leaderboard" className="quick-path"><span className="path-index">03</span><span className="path-icon">✳</span><span className="path-copy"><b>CLIMB THE RANKS</b><small>Follow verified results</small></span><span className="path-arrow">↗</span></Link>
   </section>
 
+  <section className="competition-showcase">
+    <div className="circuit-heading">
+      <div><div className="section-overline"><span>THE COMPETITIVE CIRCUIT</span><i>01 / LIVE PLATFORM</i></div><h2>BUILT FOR THE<br/><em>BIG MOMENT.</em></h2></div>
+      <p>From your first tournament to your next creator drop, every step should be clear, fair and earned.</p>
+    </div>
+    <div className="circuit-board">
+      <Link to="/tournaments" className="circuit-feature">
+        <div className="circuit-feature-top"><span>01 / TOURNAMENT HUB</span><span className="circuit-status"><i/> LIVE DATA ONLY</span></div>
+        <div className="circuit-feature-art"><div className="circuit-ring circuit-ring-one"/><div className="circuit-ring circuit-ring-two"/><strong>R<span>.</span></strong><small>ENTER THE ARENA</small></div>
+        <div className="circuit-feature-copy"><div><h3>REAL EVENTS.<br/>REAL RULES.</h3><p>Browse official community tournaments. Listings appear only after an organiser publishes a verified event.</p></div><b>VIEW TOURNAMENTS ↗</b></div>
+      </Link>
+      <div className="circuit-sidecards">
+        <Link to="/leaderboard" className="circuit-sidecard">
+          <div className="circuit-sidecard-top"><span>02 / FAIR PLAY</span><b>↗</b></div><div className="circuit-side-art rank-art"><span>01</span><i>RESULTS UNDER REVIEW</i></div><h3>RANKINGS YOU EARN.</h3><p>Player and team rankings follow reviewed match results—not sample scores.</p>
+        </Link>
+        <Link to="/creator-studio" className="circuit-sidecard">
+          <div className="circuit-sidecard-top"><span>03 / CREATOR SPACE</span><b>↗</b></div><div className="circuit-side-art creator-art"><span>REC</span><i>MAKE YOUR MOMENT</i></div><h3>YOUR GAME. YOUR STORY.</h3><p>Create and share gameplay content as the creator features become available.</p>
+        </Link>
+      </div>
+    </div>
+    <div className="circuit-footnote"><span>NO INVENTED COUNTS. NO FAKE PRIZE POOLS.</span><span>ONLY VERIFIED EVENTS & REVIEWED RESULTS.</span></div>
+  </section>
+
   <section className="platform-intro">
     <div className="section-overline"><span>THE ROUTER STANDARD</span><i>01 — 03</i></div>
     <div className="intro-layout"><h2>NOT JUST<br/>ANOTHER <em>LOBBY.</em></h2><div className="intro-copy"><p>ROUTER.ESPORTS is being built as a home for the competitive community — from first-time players to squads ready to prove themselves.</p><p className="intro-highlight"><span>THE RULE IS SIMPLE:</span> skill matters. Fair play matters. Your journey belongs to you.</p></div></div>
