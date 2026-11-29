@@ -65,6 +65,20 @@ function Home(){return <main className="premium-home">
     <div className="circuit-footnote"><span>NO INVENTED COUNTS. NO FAKE PRIZE POOLS.</span><span>CLEAR EVENT DETAILS. RESULTS SUBJECT TO REVIEW.</span></div>
   </section>
 
+  <section className="featured-games">
+    <div className="section-overline"><span>THE GAME FLOOR</span><i>03 / GAME SUPPORT</i></div>
+    <div className="featured-games-heading"><h2>ONE GAME.<br/><em>ALL HEART.</em></h2><p>We are starting with a focused game experience. More titles will be added only after their tournament rules, moderation and backend support are ready.</p></div>
+    <div className="featured-game-grid">
+      <Link to="/tournaments" className="featured-game-card featured-game-active">
+        <div className="featured-game-art"><div className="game-orbit game-orbit-a"/><div className="game-orbit game-orbit-b"/><span className="game-monogram">FF<span>MAX</span></span><small>ROUTER / GAME 001</small></div>
+        <div className="featured-game-info"><div><span className="game-support-label"><i/> CURRENT TOURNAMENT GAME</span><h3>FREE FIRE MAX</h3><p>Explore published community events and check every rule before entering.</p></div><b>EXPLORE EVENTS ↗</b></div>
+      </Link>
+      <div className="featured-game-next">
+        <div className="next-game-mark">＋</div><span className="game-support-label">EXPANDING THE ARENA</span><h3>MORE GAMES.<br/>DONE RIGHT.</h3><p>Additional titles are not enabled yet. Each game needs its own verified event setup, fair-play process and safety checks.</p><span className="next-game-foot">NO UNVERIFIED GAME LISTINGS</span>
+      </div>
+    </div>
+  </section>
+
   <section className="platform-intro">
     <div className="section-overline"><span>THE ROUTER STANDARD</span><i>01 — 03</i></div>
     <div className="intro-layout"><h2>NOT JUST<br/>ANOTHER <em>LOBBY.</em></h2><div className="intro-copy"><p>ROUTER.ESPORTS is being built as a home for the competitive community — from first-time players to squads ready to prove themselves.</p><p className="intro-highlight"><span>THE RULE IS SIMPLE:</span> skill matters. Fair play matters. Your journey belongs to you.</p></div></div>

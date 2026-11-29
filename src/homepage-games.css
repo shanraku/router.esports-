@@ -1,0 +1,41 @@
+/* ROUTER.ESPORTS — featured game floor */
+.featured-games{padding:76px 0 34px;border-bottom:1px solid rgba(145,151,210,.18)}
+.featured-games-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin:0 0 28px}
+.featured-games-heading h2{margin:0;font:700 clamp(46px,6vw,74px)/.92 var(--font-display);letter-spacing:-.075em;color:#f4f5ff}
+.featured-games-heading h2 em{font-style:normal;background:linear-gradient(100deg,#a99aff,#63dfff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.featured-games-heading>p{max-width:360px;margin:0 0 5px;color:#9ba2b5;font-size:12px;line-height:1.9}
+.featured-game-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}
+.featured-game-card,.featured-game-next{position:relative;min-width:0;overflow:hidden;border:1px solid rgba(145,151,210,.2);background:linear-gradient(145deg,rgba(28,34,67,.76),rgba(10,14,28,.94))}
+.featured-game-card{display:flex;flex-direction:column;padding:20px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.featured-game-card:hover{transform:translateY(-4px);border-color:rgba(107,188,255,.58);box-shadow:0 20px 48px rgba(45,72,180,.14)}
+.featured-game-art{height:260px;position:relative;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 50%,rgba(255,145,79,.17),rgba(111,91,255,.12) 42%,transparent 72%)}
+.featured-game-art:before{content:"";position:absolute;inset:12% 18%;border:1px solid rgba(255,173,111,.24);border-radius:50%;transform:rotate(-22deg)}
+.game-orbit{position:absolute;border:1px solid rgba(255,169,108,.35);border-radius:50%}
+.game-orbit-a{width:74%;height:48%;transform:rotate(28deg)}
+.game-orbit-b{width:90%;height:68%;transform:rotate(-36deg);border-color:rgba(117,144,255,.32)}
+.game-monogram{position:relative;display:flex;align-items:baseline;gap:5px;font:900 clamp(64px,10vw,112px)/.9 var(--font-display);letter-spacing:-.09em;color:#fff1e8;text-shadow:0 0 40px rgba(255,151,83,.24)}
+.game-monogram span{font-size:.34em;letter-spacing:.08em;color:#ffc08f}
+.featured-game-art>small{position:absolute;left:4px;bottom:7px;color:#9da9c4;font:8px var(--font-mono);letter-spacing:2px}
+.featured-game-info{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;padding-top:20px;border-top:1px solid rgba(145,151,210,.2)}
+.game-support-label{display:flex;align-items:center;gap:8px;color:#73dcff;font:8px var(--font-mono);letter-spacing:1.35px}
+.game-support-label i{width:6px;height:6px;border-radius:50%;background:#73dcff;box-shadow:0 0 10px #73dcff}
+.featured-game-info h3{margin:10px 0 7px;font:700 25px/1 var(--font-display);letter-spacing:-.04em;color:#f4f5ff}
+.featured-game-info p,.featured-game-next p{max-width:420px;margin:0;color:#9299ac;font-size:10px;line-height:1.85}
+.featured-game-info>b{flex-shrink:0;color:#68dfff;font:9px var(--font-mono);letter-spacing:1px}
+.featured-game-next{padding:25px;display:flex;flex-direction:column;justify-content:center;min-height:390px;background:radial-gradient(ellipse at 90% 10%,rgba(96,106,255,.17),transparent 50%),linear-gradient(145deg,rgba(20,25,51,.88),rgba(10,14,28,.96))}
+.next-game-mark{width:58px;height:58px;display:grid;place-items:center;margin-bottom:28px;border:1px solid rgba(121,155,255,.35);color:#a99aff;font:300 38px/1 var(--font-display)}
+.featured-game-next h3{margin:17px 0 12px;color:#f4f5ff;font:700 clamp(25px,3vw,34px)/.98 var(--font-display);letter-spacing:-.05em}
+.featured-game-next p{max-width:330px}
+.next-game-foot{margin-top:28px;padding-top:14px;border-top:1px solid rgba(145,151,210,.2);color:#77839e;font:8px var(--font-mono);letter-spacing:1.3px}
+@media(max-width:760px){
+ .featured-games{padding:58px 0 28px}
+ .featured-games-heading{display:block;margin-bottom:22px}
+ .featured-games-heading h2{font-size:clamp(48px,13vw,66px)}
+ .featured-games-heading>p{margin-top:16px}
+ .featured-game-grid{grid-template-columns:1fr}
+ .featured-game-art{height:220px}
+ .featured-game-info{display:block}
+ .featured-game-info>b{display:inline-block;margin-top:15px}
+ .featured-game-next{min-height:300px;padding:20px}
+}
+@media(prefers-reduced-motion:reduce){.featured-game-card{transition:none!important}}
