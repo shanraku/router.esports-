@@ -6,5 +6,6 @@ import './index.css';
 import './premium.css';
 import './homepage-premium.css';
 import './homepage-circuit.css';
+import './homepage-games.css';
 
 createRoot(document.getElementById('root')).render(<React.StrictMode><BrowserRouter basename={import.meta.env.BASE_URL}><App /></BrowserRouter></React.StrictMode>);
