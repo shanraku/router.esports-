@@ -61,6 +61,7 @@ export default function MfaSetup() {
       setSecret('');setQr('');setChallenge(null);setCode('');
       const {data}=await supabase.auth.mfa.getAuthenticatorAssuranceLevel();
       setAal(data?.currentLevel || 'aal2');
+      setFactor(current=>current ? {...current,status:'verified'} : current);
       setMessage('MFA successfully verified. Your session is now protected with the authenticator.');
     } catch(err) { setError(err.message || 'Code verification failed. Check your phone time and try again.'); }
     finally { setBusy(false); }
