@@ -1,0 +1,40 @@
+/* Secure tournament review queue */
+.admin-review-page{width:min(1180px,calc(100% - 40px));margin:0 auto;padding:54px 0 90px}
+.admin-review-heading{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:28px 0 34px}
+.admin-review-heading h1{margin:0;font:800 clamp(44px,7vw,76px)/.92 var(--font-display);letter-spacing:-.075em;color:#f5f6ff}
+.admin-review-heading h1 span{background:linear-gradient(100deg,#a99aff,#66dcff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.admin-review-heading p{margin:16px 0 0;color:#9ba2b5;font-size:13px;line-height:1.7}
+.admin-review-mark{font:900 76px/.9 var(--font-display);color:#a99aff;text-shadow:0 0 36px rgba(130,113,255,.28)}
+.admin-review-mark span{color:#69dfff}
+.admin-review-security{display:grid;grid-template-columns:190px 1fr;gap:18px;padding:18px 20px;margin-bottom:34px;border:1px solid rgba(104,220,255,.24);background:linear-gradient(100deg,rgba(61,102,173,.12),rgba(20,25,49,.56))}
+.admin-review-security>b{color:#70dfff;font:9px var(--font-mono);letter-spacing:1.5px}
+.admin-review-security p{margin:0;color:#aeb6ca;font-size:11px;line-height:1.8}
+.admin-review-list-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:18px}
+.admin-review-list-head small{color:#78dfff;font:9px var(--font-mono);letter-spacing:1.5px}
+.admin-review-list-head h2{margin:8px 0 0;color:#f4f5ff;font:700 24px/1 var(--font-display);letter-spacing:-.04em}
+.admin-review-list-head>span{color:#9ca6bf;font:9px var(--font-mono);letter-spacing:1px}
+.admin-review-state{padding:28px;border:1px solid rgba(145,151,210,.2);background:rgba(17,21,41,.72);color:#aeb6ca;font-size:12px;line-height:1.8}
+.admin-review-state>b{display:block;margin-bottom:8px;color:#f2f4ff;font:700 16px var(--font-display)}
+.admin-review-state p{max-width:700px}
+.admin-review-error{border-color:rgba(255,170,110,.3)}
+.admin-review-card{padding:22px;margin:0 0 14px;border:1px solid rgba(145,151,210,.2);background:linear-gradient(145deg,rgba(25,30,59,.82),rgba(10,14,28,.96))}
+.admin-review-card-top{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#75dfff;font:9px var(--font-mono);letter-spacing:1px}
+.admin-review-card-top b{color:#d6b0ff;font-size:8px}
+.admin-review-card h3{margin:14px 0 8px;color:#f6f6ff;font:700 24px var(--font-display);letter-spacing:-.04em}
+.admin-review-card>p{margin:0;color:#9ca5bb;font-size:11px;line-height:1.8}
+.admin-review-meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:18px 0;margin-top:14px;border-top:1px solid rgba(145,151,210,.16);border-bottom:1px solid rgba(145,151,210,.16)}
+.admin-review-meta div{min-width:0}
+.admin-review-meta small{display:block;margin-bottom:7px;color:#7886a4;font:8px var(--font-mono);letter-spacing:1px}
+.admin-review-meta b{display:block;color:#dce3f6;font-size:10px;line-height:1.5;overflow-wrap:anywhere}
+.admin-review-rules{margin:16px 0;color:#b9c1d5;font-size:11px;line-height:1.8}
+.admin-review-rules summary{cursor:pointer;color:#7edfff;font:9px var(--font-mono);letter-spacing:1px}
+.admin-review-rules p{white-space:pre-wrap}
+.admin-review-reason{display:block;margin-top:18px;color:#8b9ab8;font:9px var(--font-mono);letter-spacing:1px}
+.admin-review-reason textarea{display:block;width:100%;min-height:78px;margin-top:9px;padding:12px;border:1px solid rgba(145,151,210,.24);border-radius:3px;background:rgba(7,10,22,.8);color:#f3f5ff;font-size:12px;line-height:1.6;font-family:inherit;resize:vertical}
+.admin-review-actions{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:14px}
+.admin-review-actions small{max-width:440px;color:#8490a9;font-size:10px;line-height:1.7}
+.admin-review-feedback{padding:12px 16px;margin-top:18px;font-size:11px;line-height:1.7}
+.admin-review-feedback.error{border:1px solid rgba(255,157,116,.3);color:#ffc4a8}
+.admin-review-feedback.success{border:1px solid rgba(101,223,190,.3);color:#91f1d2}
+.admin-review-footer{display:flex;justify-content:space-between;gap:12px;margin-top:26px}
+@media(max-width:720px){.admin-review-page{width:min(100% - 28px,1180px);padding:38px 0 64px}.admin-review-heading h1{font-size:clamp(42px,12vw,62px)}.admin-review-mark{font-size:58px}.admin-review-security{grid-template-columns:1fr;gap:8px}.admin-review-meta{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-review-actions{align-items:stretch;flex-direction:column}.admin-review-actions .button{width:100%}.admin-review-card{padding:16px}.admin-review-footer{flex-direction:column}.admin-review-footer>*{width:100%}}
