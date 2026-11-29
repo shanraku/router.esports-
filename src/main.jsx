@@ -8,5 +8,6 @@ import './homepage-premium.css';
 import './homepage-circuit.css';
 import './homepage-games.css';
 import './admin-tournament-review.css';
+import './mfa-setup.css';
 
 createRoot(document.getElementById('root')).render(<React.StrictMode><BrowserRouter basename={import.meta.env.BASE_URL}><App /></BrowserRouter></React.StrictMode>);
